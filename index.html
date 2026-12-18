@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101827">
+  <title>C++ Quiz Master</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div class="brand-mark">C++</div>
+      <div><h1>C++ Quiz Master</h1><p>Learn • Practice • Improve</p></div>
+    </header>
+
+    <section id="home-screen" class="panel">
+      <p class="eyebrow">WELCOME, PROGRAMMER</p>
+      <h2>Ready to test your C++ skills?</h2>
+      <p class="muted">Choose a level and a game mode to begin.</p>
+
+      <label for="level">Select difficulty</label>
+      <select id="level">
+        <option value="Beginner">Beginner</option>
+        <option value="Intermediate">Intermediate</option>
+        <option value="Advanced">Advanced</option>
+        <option value="Expert">Expert</option>
+        <option value="All">All levels</option>
+      </select>
+
+      <label for="mode">Select game mode</label>
+      <select id="mode">
+        <option value="practice">Practice mode — explanations after each answer</option>
+        <option value="timed">Timed challenge — 20 seconds per question</option>
+      </select>
+
+      <button id="start-btn" class="primary">Start quiz</button>
+      <div class="stats-row">
+        <div class="stat"><strong id="best-score">0</strong><span>Best score</span></div>
+        <div class="stat"><strong id="played-count">0</strong><span>Quizzes played</span></div>
+      </div>
+      <button id="leaderboard-btn" class="secondary">View this device's leaderboard</button>
+      <p class="small muted">This starter version works offline. Scores are saved on this device.</p>
+    </section>
+
+    <section id="quiz-screen" class="panel hidden">
+      <div class="quiz-meta">
+        <span id="question-count">Question 1 / 10</span>
+        <span id="timer" class="timer hidden">20s</span>
+        <span id="score-label">Score: 0</span>
+      </div>
+      <div class="progress-track"><div id="progress-bar"></div></div>
+      <p id="category" class="eyebrow"></p>
+      <h2 id="question-text">Question text</h2>
+      <div id="options" class="options"></div>
+      <div id="feedback" class="feedback hidden"></div>
+      <button id="next-btn" class="primary hidden">Next question</button>
+      <button id="quit-btn" class="text-button">Exit quiz</button>
+    </section>
+
+    <section id="result-screen" class="panel hidden">
+      <p class="eyebrow">QUIZ COMPLETED</p>
+      <h2 id="result-title">Well done!</h2>
+      <div class="result-score"><strong id="final-score">0</strong><span>/ 10</span></div>
+      <p id="result-message" class="muted"></p>
+      <div class="stats-row">
+        <div class="stat"><strong id="correct-count">0</strong><span>Correct</span></div>
+        <div class="stat"><strong id="wrong-count">0</strong><span>Incorrect</span></div>
+      </div>
+      <button id="again-btn" class="primary">Play again</button>
+      <button id="home-btn" class="secondary">Back to home</button>
+    </section>
+
+    <section id="leaderboard-screen" class="panel hidden">
+      <p class="eyebrow">PERSONAL RECORDS</p>
+      <h2>Leaderboard</h2>
+      <p class="muted">Top scores saved in this browser/device.</p>
+      <ol id="leaderboard-list" class="leaderboard-list"></ol>
+      <button id="leaderboard-home-btn" class="secondary">Back to home</button>
+    </section>
+
+    <footer>Built for C++ learners · C++ Quiz Master</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
